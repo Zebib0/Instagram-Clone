@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209947212649",
+    "project_id": "instagram-clone-dbf20",
+    "storage_bucket": "instagram-clone-dbf20.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209947212649:android:b87d3c75f46b169f031bf8",
+        "android_client_info": {
+          "package_name": "com.example.instagram_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXybYziAG-cgwDlu3xQPiaVmvt0D5vI8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
