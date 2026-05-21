@@ -17,7 +17,7 @@ class _LoginState extends State<Login> {
         child: Padding(
           padding: EdgeInsets.fromLTRB(30, 150, 30, 0),
           child: Form(
-            child: Expanded(
+             child: SingleChildScrollView(
               child: Column(
                 children: [
                   Text('Instagram',
